@@ -8,7 +8,9 @@ public class MusicSong {
     public int image;
     @Nullable
     public Drawable imageDrw;
+    @Nullable
     public String title;
+    @Nullable
     public String brief;
 
 }
