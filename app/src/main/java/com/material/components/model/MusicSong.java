@@ -13,4 +13,12 @@ public class MusicSong {
     @Nullable
     public String brief;
 
+    public MusicSong() {}
+
+    public MusicSong(int image, @Nullable String title, @Nullable String brief) {
+        this.image = image;
+        this.title = title;
+        this.brief = brief;
+    }
+
 }
