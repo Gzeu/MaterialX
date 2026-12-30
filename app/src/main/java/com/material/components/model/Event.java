@@ -9,7 +9,7 @@ public class Event implements Serializable {
     public String location;
     public String from;
     public String to;
-    public Boolean is_allday;
+    public Boolean is_allday = false;
     public String timezone;
 
 }
